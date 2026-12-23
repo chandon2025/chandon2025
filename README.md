@@ -1,92 +1,27 @@
- 
+# UniLost
 
-      <filter id="glow">
-        <feGaussianBlur stdDeviation="3.5" result="coloredBlur"/>
-        <feMerge>
-          <feMergeNode in="coloredBlur"/>
-          <feMergeNode in="SourceGraphic"/>
-        </feMerge>
-      </filter>
-    </defs>
+UniLost is a lost-and-found application with a React/Vite frontend and an
+Express/TypeScript backend.
 
-    <text x="50%" y="50%" 
-          dominant-baseline="middle" 
-          text-anchor="middle"
-          font-size="52"
-          font-family="Segoe UI, Poppins, sans-serif"
-          fill="url(#gradient)"
-          filter="url(#glow)">
-      👋 Hi, I'm Chandon Kumar Sarker
-    </text>
-  </svg>
-</h1>
+## Run locally
 
-<p align="center">
-  🚀 Passionate Developer | 💻 Coding Enthusiast | 🌱 Lifelong Learner
-</p>
+1. Make sure MongoDB is running. The backend defaults to
+   `mongodb://127.0.0.1:27017/unilost`.
+2. Install dependencies once with `npm install` in both `unilost-backend/` and
+   `unilost-frontend/`.
+3. Run `.\start.ps1` from this folder, or start each app in its own terminal:
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chandon2025&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
-</p>
+   ```powershell
+   cd unilost-backend
+   npm run dev
+   ```
 
----
+   ```powershell
+   cd unilost-frontend
+   npm run dev
+   ```
 
-## 🚀 Skills & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,tailwind,sqlite,git,github" />
-</p>
-
----
-
-## 📚 Currently Working On
-
-- 🔹 Building projects with **C / C++ / Java**  
-- 🔹 Practicing **Data Structures & Algorithms (DSA)**  
-- 🔹 Developing responsive UI using **HTML, CSS, JS, TailwindCSS**  
-- 🔹 Learning **SQLite** for database handling  
-
----
-
-## 🌱 Goals
-
-- 🚀 Master **Advanced Algorithms & Competitive Programming**  
-- 🌍 Contribute to **Open Source Projects**  
-- 🧩 Build **Full-Stack Applications** with database integration  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chandon2025&show_icons=true&theme=radical" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandon2025&layout=compact&theme=radical" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chandon2025&theme=radical" />
-</p>
-
----
-
-## 🏆 Achievements & Activity
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chandon2025&theme=radical&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/chandon2025">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⭐️ <b>Thanks for visiting my profile! Feel free to explore my repositories 😊</b>
-</p>
+The backend health check is at `http://localhost:5000/api/v1/health`. The
+frontend is normally at `http://localhost:5173`; if that port is occupied, Vite
+selects another available port. Development CORS permits localhost frontend
+ports.
